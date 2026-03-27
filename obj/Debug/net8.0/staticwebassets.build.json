@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "8u7gPobc+Gyp59DyCFIzsSYyEWpu+UDtGSyI4+UTvMI=",
+  "Source": "JobPortalMicroservices",
+  "BasePath": "_content/JobPortalMicroservices",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,4 @@
+2026-03-25 13:18:23.664 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-03-25 13:18:23.772 +05:30 [INF] Dashboard endpoint called at "2026-03-25T07:48:23.7704792Z"
+2026-03-25 13:18:23.781 +05:30 [INF] Dashboard data returned successfully
+2026-03-25 13:18:23.800 +05:30 [INF] HTTP GET /api/dashboard responded 200 in 51.1541 ms

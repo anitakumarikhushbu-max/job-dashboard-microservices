@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobPortalMicroservices", "JobPortalMicroservices.csproj", "{C6724E1B-CEE2-4E40-9690-FD7FA6D50015}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthService", "..\AuthService\AuthService.csproj", "{1C5E8488-46B9-4871-8D6D-D8C7841D2967}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobService", "..\JobService\JobService.csproj", "{335A6348-7280-4283-8049-11C0E639FEBD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApplicationService", "..\ApplicationService\ApplicationService.csproj", "{1139CBD7-DF3C-40C3-BD69-A645E651E0B0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NotificationService", "..\NotificationService\NotificationService.csproj", "{E5208D0F-8F7A-4FC4-A1FD-C86849B4C69D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiGateway", "..\ApiGateway\ApiGateway.csproj", "{A002C3D5-A2F4-4FE0-8E9D-015A0A447AF4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserService", "..\UserService\UserService.csproj", "{89F2781F-5C33-4E60-A7A1-A31FFC7F7562}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C6724E1B-CEE2-4E40-9690-FD7FA6D50015}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6724E1B-CEE2-4E40-9690-FD7FA6D50015}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6724E1B-CEE2-4E40-9690-FD7FA6D50015}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6724E1B-CEE2-4E40-9690-FD7FA6D50015}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1C5E8488-46B9-4871-8D6D-D8C7841D2967}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C5E8488-46B9-4871-8D6D-D8C7841D2967}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C5E8488-46B9-4871-8D6D-D8C7841D2967}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C5E8488-46B9-4871-8D6D-D8C7841D2967}.Release|Any CPU.Build.0 = Release|Any CPU
+		{335A6348-7280-4283-8049-11C0E639FEBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{335A6348-7280-4283-8049-11C0E639FEBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{335A6348-7280-4283-8049-11C0E639FEBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{335A6348-7280-4283-8049-11C0E639FEBD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1139CBD7-DF3C-40C3-BD69-A645E651E0B0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1139CBD7-DF3C-40C3-BD69-A645E651E0B0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1139CBD7-DF3C-40C3-BD69-A645E651E0B0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1139CBD7-DF3C-40C3-BD69-A645E651E0B0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E5208D0F-8F7A-4FC4-A1FD-C86849B4C69D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5208D0F-8F7A-4FC4-A1FD-C86849B4C69D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5208D0F-8F7A-4FC4-A1FD-C86849B4C69D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5208D0F-8F7A-4FC4-A1FD-C86849B4C69D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A002C3D5-A2F4-4FE0-8E9D-015A0A447AF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A002C3D5-A2F4-4FE0-8E9D-015A0A447AF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A002C3D5-A2F4-4FE0-8E9D-015A0A447AF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A002C3D5-A2F4-4FE0-8E9D-015A0A447AF4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{89F2781F-5C33-4E60-A7A1-A31FFC7F7562}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89F2781F-5C33-4E60-A7A1-A31FFC7F7562}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89F2781F-5C33-4E60-A7A1-A31FFC7F7562}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89F2781F-5C33-4E60-A7A1-A31FFC7F7562}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {27BA2219-8370-42EE-BE7F-4ACB4A3E83CA}
+	EndGlobalSection
+EndGlobal
